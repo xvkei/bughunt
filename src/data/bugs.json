@@ -1,0 +1,58 @@
+{
+  "levels": [
+    {
+      "id": "login",
+      "name": "Login Page",
+      "bugs": {
+        "visual": [
+          { "id": "v01", "element": "submit-btn", "description": "Button color blends into background", "severity": "low" },
+          { "id": "v02", "element": "error-msg", "description": "Error text is invisible (white on white)", "severity": "medium" },
+          { "id": "v03", "element": "logo", "description": "Logo is stretched/distorted", "severity": "low" },
+          { "id": "v04", "element": "username-label", "description": "Label is misaligned with its input field", "severity": "low" }
+        ],
+        "functional": [
+          { "id": "f01", "element": "email-input", "description": "Accepts invalid email format", "severity": "high" },
+          { "id": "f02", "element": "password-input", "description": "Password is visible in plain text", "severity": "high" },
+          { "id": "f03", "element": "forgot-link", "description": "Forgot password link goes nowhere", "severity": "medium" },
+          { "id": "f04", "element": "remember-me", "description": "Checkbox state doesn't save", "severity": "medium" }
+        ]
+      }
+    },
+    {
+      "id": "signup",
+      "name": "Signup Form",
+      "bugs": {
+        "visual": [
+          { "id": "v05", "element": "signup-title", "description": "Title text is too small to read", "severity": "low" },
+          { "id": "v06", "element": "confirm-password", "description": "Input field is too narrow to see text", "severity": "medium" },
+          { "id": "v07", "element": "terms-label", "description": "Terms text is strikethrough for no reason", "severity": "low" },
+          { "id": "v08", "element": "signup-btn", "description": "Button is pushed outside the form border", "severity": "medium" }
+        ],
+        "functional": [
+          { "id": "f05", "element": "name-input", "description": "Accepts numbers as a valid name", "severity": "medium" },
+          { "id": "f06", "element": "email-signup", "description": "No validation on email field", "severity": "high" },
+          { "id": "f07", "element": "password-signup", "description": "Password has no minimum length requirement", "severity": "high" },
+          { "id": "f08", "element": "terms-checkbox", "description": "Form submits even when terms are unchecked", "severity": "high" }
+        ]
+      }
+    },
+    {
+      "id": "dashboard",
+      "name": "Dashboard",
+      "bugs": {
+        "visual": [
+          { "id": "v09", "element": "nav-logo", "description": "Nav logo is upside down", "severity": "low" },
+          { "id": "v10", "element": "stats-card", "description": "Stats card text overflows outside the box", "severity": "medium" },
+          { "id": "v11", "element": "table-header", "description": "Table header has no contrast from body rows", "severity": "low" },
+          { "id": "v12", "element": "alert-banner", "description": "Alert banner covers part of the content below", "severity": "medium" }
+        ],
+        "functional": [
+          { "id": "f09", "element": "search-bar", "description": "Search bar doesn't filter results", "severity": "high" },
+          { "id": "f10", "element": "logout-btn", "description": "Logout button does nothing", "severity": "high" },
+          { "id": "f11", "element": "sort-btn", "description": "Sort button reverses wrong column", "severity": "medium" },
+          { "id": "f12", "element": "export-btn", "description": "Export downloads an empty file", "severity": "high" }
+        ]
+      }
+    }
+  ]
+}
